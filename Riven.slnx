@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Riven.Agent/Riven.Agent.csproj" />
+    <Project Path="src/Riven.Core/Riven.Core.csproj" />
+  </Folder>
+</Solution>
