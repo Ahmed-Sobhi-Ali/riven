@@ -13,7 +13,6 @@ Manage independent Docker environments from a single interface, without introduc
 
 [Overview](#overview) · [Architecture](#architecture) · [Capabilities](#planned-capabilities) · [Getting started](#getting-started) · [Roadmap](#roadmap) · [Contributing](#contributing)
 
-**An independent engineering project by Ahmed Sobhi, sponsored by [Black Node](https://blacknodehq.com).**
 
 </div>
 
